@@ -3,21 +3,54 @@ layout: default
 title: Home
 ---
 
-# Hi, I'm Anup Tiwari 👋
+# Hi, I'm Anupam Tiwari 👋
 
-Welcome to my personal website hosted on GitHub Pages.
+Process Design Engineer turning P&IDs into structured data. Exploring P&ID automation & DEXPI using Python, .NET, SQL, Power BI & AI coding workflows.
 
 ## About Me
 
-I'm currently exploring software development, open source, and building cool projects.
+- Specializing in P&ID development, review, and coordination across multidisciplinary teams
+- Connecting process design, plant data, 3D design, and engineering reporting
+- Interested in engineering automation, digital workflows, and practical AI-assisted design support
+- Focused on improving engineering data quality, interoperability, and review efficiency
+
+## What I Work On
+
+- P&ID and PFD development and checking
+- Project data quality and drawing consistency review
+- Engineering data extraction and structured digital outputs
+- Drawing comparison and markup review
+- DEXPI-based interoperability and practical automation use cases
+
+## Core Skills
+
+**Engineering & Design**
+- SmartPlant P&ID (SPPID)
+- AVEVA E3D
+- AutoCAD Plant 3D
+- Bluebeam Revu
+- FEED-stage process design documentation
+
+**Data & Automation**
+- Python
+- C# / .NET basics
+- SQL Server
+- Power BI
+- Engineering workflow automation
 
 ## Projects
 
-- Coming soon...
+- **[Hazop_App](https://github.com/anuptiwari2001/Hazop_App)** — Web-based HAZOP analysis application that reviews P&ID PDF drawings, identifies instruments, equipment, and pipe runs, and generates risk assessment findings
+- **[pid-extraction-api](https://github.com/anuptiwari2001/pid-extraction-api)** — AI-powered P&ID Extraction API that converts Piping & Instrumentation Diagrams into structured data
+- **[PID-Reviewer](https://github.com/anuptiwari2001/PID-Reviewer)** — Local P&ID PDF reviewer that screens for design gaps and inconsistencies
+- **[PID-Inspector](https://github.com/anuptiwari2001/PID-Inspector)** — Local P&ID quality inspector (Proteus XML, Plant 3D JSON/CSV, or PDF text layer)
+- **[product-api-dotnet](https://github.com/anuptiwari2001/product-api-dotnet)** — RESTful Product API built with .NET
+- **[applied-nlp-projects](https://github.com/anuptiwari2001/applied-nlp-projects)** — Curated collection of NLP projects built with Python and Scikit-Learn
 
 ## Contact
 
-Feel free to reach out via [GitHub](https://github.com/anuptiwari2001).
+- [GitHub](https://github.com/anuptiwari2001)
+- [LinkedIn](https://www.linkedin.com/in/anupam-tiwari-4728431a0)
 
 ---
 
