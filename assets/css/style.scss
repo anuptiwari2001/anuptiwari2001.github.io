@@ -3,10 +3,11 @@
 
 @import "{{ site.theme }}";
 
-/* Background image at 50% opacity */
+/* Full-page background image at 50% opacity */
 body {
   position: relative;
-  background-color: #f0f0f0;
+  background-color: #e8e8e8;
+  margin: 0;
 }
 
 body::before {
@@ -25,30 +26,44 @@ body::before {
   pointer-events: none;
 }
 
-/* White panel behind ALL text – 10% more faded than before (0.88 → 0.78) */
+/* Outer wrapper transparent – panels live on header + section */
 .wrapper {
-  background-color: rgba(255, 255, 255, 0.78);
-  border-radius: 10px;
-  padding: 1.75rem 2rem;
-  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+  background: transparent !important;
+  box-shadow: none !important;
+  max-width: 900px;
 }
 
-/* Header (name + title) shares the same panel look */
-header {
-  background-color: rgba(255, 255, 255, 0.78);
-  border-radius: 10px;
-  padding: 1rem 1.25rem;
-  margin-bottom: 1rem;
+/*
+  LEFT column  = header  (name, bio, GitHub link)
+  RIGHT column = section (About Me, Projects, Skills, Contact)
+  Both get the same white semi-transparent panel
+*/
+header,
+section {
+  background-color: rgba(255, 255, 255, 0.78) !important;
+  border-radius: 12px;
+  padding: 1.5rem 1.75rem !important;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.07);
+  margin-bottom: 1.25rem;
 }
 
-/* Ensure sections and lists stay readable */
-section,
-.wrapper section,
-.wrapper p,
-.wrapper ul,
-.wrapper h1,
-.wrapper h2,
-.wrapper h3 {
+/* Text stays above the panel */
+header h1,
+header p,
+section h1,
+section h2,
+section h3,
+section p,
+section ul,
+section li {
   position: relative;
   z-index: 1;
+}
+
+/* Footer also readable */
+footer {
+  background-color: rgba(255, 255, 255, 0.65);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-top: 0.5rem;
 }
