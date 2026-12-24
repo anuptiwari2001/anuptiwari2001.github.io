@@ -3,10 +3,10 @@
 
 @import "{{ site.theme }}";
 
-/* Background image at 50% opacity – content stays fully readable */
+/* Background image at 50% opacity */
 body {
   position: relative;
-  background-color: #f8f8f8;
+  background-color: #f0f0f0;
 }
 
 body::before {
@@ -25,10 +25,30 @@ body::before {
   pointer-events: none;
 }
 
-/* Keep main content area readable on the background */
+/* White panel behind ALL text – 10% more faded than before (0.88 → 0.78) */
 .wrapper {
-  background-color: rgba(255, 255, 255, 0.88);
-  border-radius: 8px;
-  padding: 1.5rem;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  background-color: rgba(255, 255, 255, 0.78);
+  border-radius: 10px;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* Header (name + title) shares the same panel look */
+header {
+  background-color: rgba(255, 255, 255, 0.78);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+}
+
+/* Ensure sections and lists stay readable */
+section,
+.wrapper section,
+.wrapper p,
+.wrapper ul,
+.wrapper h1,
+.wrapper h2,
+.wrapper h3 {
+  position: relative;
+  z-index: 1;
 }
