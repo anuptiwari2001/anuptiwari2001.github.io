@@ -40,12 +40,12 @@ Process Design Engineer turning P&IDs into structured data. Exploring P&ID autom
 
 ## Projects
 
-- **[Py_pid_lib](https://github.com/anuptiwari2001/Py_pid_lib)** — Python library for parsing and analyzing Piping & Instrumentation Diagrams (P&IDs) with ISA, PIP, and ISO support
-- **[PID-Reviewer](https://github.com/anuptiwari2001/PID-Reviewer)** — Local P&ID PDF reviewer that builds a connectivity graph of lines, equipment, instruments, and off-page connectors to screen for routing, tagging, piping spec, and safety gaps
-- **[Hazop_App](https://github.com/anuptiwari2001/Hazop_App)** — Web-based HAZOP analysis application that reviews P&ID PDF drawings, identifies instruments, equipment, and pipe runs, and generates risk assessment findings using standards such as ISA and ISO
-- **[product-api-dotnet](https://github.com/anuptiwari2001/product-api-dotnet)** — RESTful Product API built with .NET featuring advanced setup, CRUD operations, and best practices
-- **[applied-nlp-projects](https://github.com/anuptiwari2001/applied-nlp-projects)** — Curated collection of NLP projects built with Python and Scikit-Learn covering the complete NLP pipeline
-- **[pid-extraction-api](https://github.com/anuptiwari2001/pid-extraction-api)** — AI-powered P&ID Extraction API that converts Piping & Instrumentation Diagrams into structured data with ISA-5.1 & PIP support
+- **[Py_pid_lib](/projects/Py_pid_lib/)** — Python library for parsing and analyzing Piping & Instrumentation Diagrams (P&IDs) with ISA, PIP, and ISO support
+- **[PID-Reviewer](/projects/PID-Reviewer/)** — Local P&ID PDF reviewer that builds a connectivity graph of lines, equipment, instruments, and off-page connectors to screen for routing, tagging, piping spec, and safety gaps
+- **[Hazop_App](/projects/Hazop_App/)** — Web-based HAZOP analysis application that reviews P&ID PDF drawings, identifies instruments, equipment, and pipe runs, and generates risk assessment findings using standards such as ISA and ISO
+- **[product-api-dotnet](/projects/product-api-dotnet/)** — RESTful Product API built with .NET featuring advanced setup, CRUD operations, and best practices
+- **[applied-nlp-projects](/projects/applied-nlp-projects/)** — Curated collection of NLP projects built with Python and Scikit-Learn covering the complete NLP pipeline
+- **[pid-extraction-api](/projects/pid-extraction-api/)** — AI-powered P&ID Extraction API that converts Piping & Instrumentation Diagrams into structured data with ISA-5.1 & PIP support
 
 ## Contact
 
